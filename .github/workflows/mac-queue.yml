@@ -1,0 +1,47 @@
+name: Shared macOS queue
+# Initial bootstrap is proof-only. The controller implementation and exact
+# immutable source pin require a separate reviewed cutover after natural drain.
+on:
+  workflow_dispatch:
+    inputs:
+      auth_probe:
+        description: Read-only keyless App installation scope verification
+        type: boolean
+        default: false
+permissions: {}
+jobs:
+  auth-probe:
+    if: github.repository == 'Mohan-Pednekar-Studio/ci-control' && github.repository_id == '1518468066' && github.ref == 'refs/heads/main' && inputs.auth_probe == true
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: read
+      id-token: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7
+        with:
+          node-version: 24
+      - name: Require configured private Studio App client ID
+        env:
+          APP_CLIENT_ID: ${{ vars.MAC_QUEUE_APP_CLIENT_ID }}
+        run: test -n "$APP_CLIENT_ID"
+      - name: Mint keyless bounded Studio installation token
+        id: queue-app
+        uses: actions/create-github-app-token@acaece7d8da19e4b5d04e168913c70a76932682e # v3.5.0
+        with:
+          client-id: ${{ vars.MAC_QUEUE_APP_CLIENT_ID }}
+          owner: Mohan-Pednekar-Studio
+          repositories: |
+            tens
+            puzzall
+            panchatarka
+          permission-actions: write
+          permission-contents: read
+          skip-token-revoke: false
+      - name: Verify exact installation repository identities (read only)
+        env:
+          QUEUE_APP_TOKEN: ${{ steps.queue-app.outputs.token }}
+        run: node scripts/verify-installation.mjs
