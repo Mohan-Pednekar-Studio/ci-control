@@ -173,7 +173,8 @@
       "at": 1798711585245,
       "runId": 52943696872,
       "conclusion": "failure",
-      "admittedRepository": "Mohan-Pednekar-Studio/panchatarka"
+      "admittedRepository": "Mohan-Pednekar-Studio/panchatarka",
+      "checked": true
     },
     "Mohan-Pednekar-Studio/tens:swift": {
       "slot": "2974",
