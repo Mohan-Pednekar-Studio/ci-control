@@ -77,8 +77,8 @@ jobs:
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with:
           repository: mohanpednekar/.github
-          # Protected, reviewed #72 merge; never use a moving ref.
-          ref: 9587ffd2899832e44c7748935378b3fcc6372eb5
+          # Protected, reviewed #79 merge; never use a moving ref.
+          ref: f7f29af8111fe0ddf7ea74e05a031836d21ef47f
           path: controller
           persist-credentials: false
       - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7
@@ -89,7 +89,7 @@ jobs:
           PREDECESSOR_SHA: ${{ vars.MAC_QUEUE_PREDECESSOR_SHA }}
           APP_CLIENT_ID: ${{ vars.MAC_QUEUE_APP_CLIENT_ID }}
         run: |
-          test "$(git -C controller rev-parse HEAD)" = '9587ffd2899832e44c7748935378b3fcc6372eb5'
+          test "$(git -C controller rev-parse HEAD)" = 'f7f29af8111fe0ddf7ea74e05a031836d21ef47f'
           [[ "$PREDECESSOR_SHA" =~ ^[a-f0-9]{40}$ ]]
           test -n "$APP_CLIENT_ID"
       - name: Mint bounded Studio App installation token
