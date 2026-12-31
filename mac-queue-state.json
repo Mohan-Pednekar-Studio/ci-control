@@ -1,14 +1,5 @@
 {
-  "active": {
-    "repository": "Mohan-Pednekar-Studio/puzzall",
-    "workflow": "testflight.yml",
-    "queueId": "abd1b839-d3be-43a6-9d34-c6c4b985dc2e",
-    "key": "Mohan-Pednekar-Studio/puzzall:dev",
-    "slot": "e0a40f050b416733baf06236cd6d9387f3ffa4b6",
-    "sha": "e0a40f050b416733baf06236cd6d9387f3ffa4b6",
-    "runAttempt": 1,
-    "runId": 52940975219
-  },
+  "active": null,
   "completed": {
     "mohanpednekar/logiverse:dev": {
       "slot": "5aa7b98849233700435c82165e3281dd19af5982",
@@ -193,10 +184,10 @@
       "conclusion": "success"
     },
     "Mohan-Pednekar-Studio/puzzall:dev": {
-      "slot": "cf6f50d05c71c4c62af5b1b91404ae7e5eb07717",
-      "sha": "cf6f50d05c71c4c62af5b1b91404ae7e5eb07717",
-      "at": 1798706556826,
-      "runId": 52931337821,
+      "slot": "e0a40f050b416733baf06236cd6d9387f3ffa4b6",
+      "sha": "e0a40f050b416733baf06236cd6d9387f3ffa4b6",
+      "at": 1798710991674,
+      "runId": 52940975219,
       "conclusion": "success",
       "devReceipt": true
     },
