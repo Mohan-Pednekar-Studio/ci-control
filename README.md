@@ -1,4 +1,4 @@
-# Studio CI control
+# Studio CI orchestrator
 
 Dedicated public runtime authority for serial macOS admission. Reusable CI
 tooling remains independent in ci-toolkit; product code and signing material

@@ -11,7 +11,7 @@ on:
 permissions: {}
 jobs:
   auth-probe:
-    if: github.repository == 'Mohan-Pednekar-Studio/ci-control' && github.repository_id == '1518468066' && github.ref == 'refs/heads/main' && inputs.auth_probe == true
+    if: github.repository == 'Mohan-Pednekar-Studio/ci-orchestrator' && github.repository_id == '1518468066' && github.ref == 'refs/heads/main' && inputs.auth_probe == true
     runs-on: ubuntu-latest
     timeout-minutes: 5
     permissions:
