@@ -196,7 +196,8 @@
       "sha": "25f19efcf4f5a72f485cb23e738e362784e4b203",
       "at": 1798837389774,
       "runId": 53197770769,
-      "conclusion": "failure"
+      "conclusion": "failure",
+      "checked": true
     }
   },
   "manual": [],
