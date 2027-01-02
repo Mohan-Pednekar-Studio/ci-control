@@ -1,14 +1,5 @@
 {
-  "active": {
-    "repository": "Mohan-Pednekar-Studio/puzzall",
-    "workflow": "native-validation.yml",
-    "queueId": "2e6b640b-2d54-4410-91ce-5c679a463804",
-    "key": "Mohan-Pednekar-Studio/puzzall:nightly",
-    "slot": "20820",
-    "sha": "95aacef8a780e42244d87073667f077667a85400",
-    "runAttempt": 1,
-    "runId": 53222082396
-  },
+  "active": null,
   "completed": {
     "mohanpednekar/logiverse:dev": {
       "slot": "5aa7b98849233700435c82165e3281dd19af5982",
@@ -156,10 +147,10 @@
       "conclusion": "success"
     },
     "Mohan-Pednekar-Studio/puzzall:nightly": {
-      "slot": "20819",
-      "sha": "13fed88760f11e96885d1ec02b8253f0cb70fc2f",
-      "at": 1798776865876,
-      "runId": 53077488296,
+      "slot": "20820",
+      "sha": "95aacef8a780e42244d87073667f077667a85400",
+      "at": 1798854882501,
+      "runId": 53222082396,
       "conclusion": "failure"
     },
     "Mohan-Pednekar-Studio/puzzall:swift": {
