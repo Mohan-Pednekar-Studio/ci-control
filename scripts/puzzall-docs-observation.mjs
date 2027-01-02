@@ -50,7 +50,7 @@ export const reviewedToolkitCommit = '9a1ee0a4e46e48741f3271457f3afff8d86356b3'
 // grant to be affected by the observation or substitute a personal alias.
 function baselineRecord(state) {
   const last = state?.completed?.[STATE_KEY]
-  if (!state || state.active != null || !last || last.conclusion !== 'success' ||
+  if (!state || state.active !== null || !last || last.conclusion !== 'success' ||
       last.devReceipt !== true || !SHA.test(last.sha ?? '') || last.slot !== last.sha ||
       !id(last.runId) || !id(last.runAttempt) ||
       (last.admittedRepository !== undefined && last.admittedRepository !== REPO) ||
