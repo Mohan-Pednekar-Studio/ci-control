@@ -1,14 +1,5 @@
 {
-  "active": {
-    "repository": "Mohan-Pednekar-Studio/puzzall",
-    "workflow": "native-validation.yml",
-    "queueId": "a23d251b-8f72-4385-b2e7-08df0fda726d",
-    "key": "Mohan-Pednekar-Studio/puzzall:nightly",
-    "slot": "20820",
-    "sha": "2d056177979201b46ef908e9d40ae82316f2f45a",
-    "runAttempt": 1,
-    "runId": 53220091466
-  },
+  "active": null,
   "completed": {
     "mohanpednekar/logiverse:dev": {
       "slot": "5aa7b98849233700435c82165e3281dd19af5982",
@@ -211,5 +202,6 @@
   },
   "manual": [],
   "startedAt": 1798053121364,
-  "cooldowns": {}
+  "cooldowns": {},
+  "buildTurn": true
 }
