@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
 const workflow=readFileSync(new URL('../.github/workflows/mac-queue.yml',import.meta.url),'utf8');
-const pin='44d97c70d265361d8777d3a5ec769bdf1d21ad29';
+const pin='c07d20d8cca28663d8bdbb944b11326f4754d135';
 test('conductor remains explicitly gated and uses immutable authority',()=>{
   assert.match(workflow,/conduct:\n\s+if:.*github\.repository_id == '1518468066'.*github\.ref == 'refs\/heads\/main'.*vars\.MAC_QUEUE_ENABLED == 'true'.*inputs\.auth_probe != true/);
   assert.equal(workflow.split(pin).length,3);
