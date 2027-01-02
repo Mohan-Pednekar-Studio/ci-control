@@ -1,14 +1,5 @@
 {
-  "active": {
-    "repository": "Mohan-Pednekar-Studio/tens",
-    "workflow": "native-validation.yml",
-    "queueId": "8d966256-7d66-424f-bd63-d1abb7fbfa84",
-    "key": "Mohan-Pednekar-Studio/tens:nightly",
-    "slot": "20820",
-    "sha": "acfdf5995eda14c3220d1b774999feb668d754a2",
-    "runAttempt": 1,
-    "runId": 53251804585
-  },
+  "active": null,
   "completed": {
     "mohanpednekar/logiverse:dev": {
       "slot": "5aa7b98849233700435c82165e3281dd19af5982",
@@ -170,11 +161,15 @@
       "conclusion": "success"
     },
     "Mohan-Pednekar-Studio/tens:nightly": {
-      "slot": "20819",
-      "sha": "fede6a2f5a1d3a1951edb7da20686839ad2d134c",
-      "at": 1798778078738,
-      "runId": 53087066336,
-      "conclusion": "failure"
+      "slot": "20820",
+      "sha": "acfdf5995eda14c3220d1b774999feb668d754a2",
+      "at": 1798867892924,
+      "runId": 53251804585,
+      "runAttempt": 1,
+      "runUpdatedAt": "2027-01-02T05:31:10Z",
+      "runStartedAt": "2027-01-02T05:04:23Z",
+      "runObservedAt": 1798867893615,
+      "conclusion": "success"
     },
     "Mohan-Pednekar-Studio/panchatarka:dev": {
       "slot": "49934e2fef5ed0ffcf726bd8e8d5e3adeee4c23c",
