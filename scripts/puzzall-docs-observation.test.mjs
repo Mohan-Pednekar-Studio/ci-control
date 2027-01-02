@@ -164,6 +164,7 @@ test('no first/failed/receiptless or active state, no cross-product or personal 
     f=>{f.state.completed[REPO+':dev'].conclusion='failure'},
     f=>{f.state.completed[REPO+':dev'].devReceipt=false},
     f=>{f.state.active={repository:REPO,sha:BASE}},
+    f=>{delete f.state.active},f=>{f.state.active=undefined},
     f=>{f.state.active={repository:'Mohan-Pednekar-Studio/panchatarka',sha:BASE}},
     f=>{f.state.completed['mohanpednekar/puzzall:dev']=f.state.completed[REPO+':dev'];delete f.state.completed[REPO+':dev']},
     f=>{f.state.completed['Mohan-Pednekar-Studio/panchatarka:dev']=f.state.completed[REPO+':dev'];delete f.state.completed[REPO+':dev']},
@@ -182,6 +183,8 @@ test('latest exact real signed receipt and green CI required, stale proof or cur
     f=>{f.gateRuns[0].head_sha='c'.repeat(40)},
     f=>{f.finalHead='c'.repeat(40)},
     f=>{f.finalState=structuredClone(f.state);f.finalState.active={repository:REPO,sha:BASE}},
+    f=>{f.finalState=structuredClone(f.state);delete f.finalState.active},
+    f=>{f.finalState=structuredClone(f.state);f.finalState.active=undefined},
     f=>{f.finalState=structuredClone(f.state);f.finalState.completed[REPO+':dev'].receiptIdentity.id=999},
   ]){const f=fixture();mutate(f);assert.equal(await f.observe(),null)}
 })
