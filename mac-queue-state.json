@@ -180,7 +180,8 @@
       "runUpdatedAt": "2027-01-02T17:06:26Z",
       "runObservedAt": 1798909616313,
       "conclusion": "failure",
-      "admittedRepository": "Mohan-Pednekar-Studio/panchatarka"
+      "admittedRepository": "Mohan-Pednekar-Studio/panchatarka",
+      "checked": true
     },
     "Mohan-Pednekar-Studio/tens:swift": {
       "slot": "2974",
